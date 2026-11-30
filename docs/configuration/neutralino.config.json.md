@@ -240,6 +240,10 @@ Enables or disables the logging feature.
 Enables or disables log file. If this setting is `false`, the framework won't write log to `neutralinojs.log`,
 and it will write logs to standard streams.
 
+### `logging.format: string`
+Overrides the default log entry format. Supports all [Easylogging++ format specifiers](https://github.com/abumq/easyloggingpp#logging-format-specifiers), 
+e.g., `"%level %datetime %msg %loc %user@%host"` (default)
+
 ### `serverHeaders: object`
 Custom headers for the static server and Websocket handshake process. For example, the following configuration
 sends a custom header with every outgoing HTTP response.
@@ -276,6 +280,10 @@ Accepts the following values:
 - `system` : Stores `.neustorage` files within the system application data directory 
 (i.e., `/home/username/.local/share/<applicationId>/.storage` on GNU/Linux systems).
 
+### `tryFallbackModes: boolean`
+Activates mode fallbacks to try launching the app in a different mode if the original mode fails. 
+For example, if this setting is set to `true` and the app has launched in window mode, it will try launching the app in window, chrome, 
+and browser modes respectively on failures (i.e., when the WebView2 runtime isn't installed on Windows).
 
 ## Window mode
 The following configuration values are used when the application runs with the window mode.

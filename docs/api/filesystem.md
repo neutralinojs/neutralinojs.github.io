@@ -195,6 +195,20 @@ await Neutralino.filesystem.updateOpenedFile(fileId, 'read', 2);
 await Neutralino.filesystem.updateOpenedFile(fileId, 'readAll', 2);
 ```
 
+## filesystem.getOpenedFiles()
+Returns all opened files.
+
+### Return Object (awaited):
+An array of opened file identifiers.
+
+```js
+await Neutralino.filesystem.openFile('./myFile.bin');
+await Neutralino.filesystem.openFile('./data/record-01.csv');
+
+let fileIds = await Neutralino.filesystem.getOpenedFiles();
+console.log(fileIds);
+```
+
 ## filesystem.getOpenedFileInfo(id)
 Returns file stream details. Throws `NE_FS_UNLTFOP` if the file stream identifier is not valid.
 
