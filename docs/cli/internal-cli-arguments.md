@@ -44,7 +44,7 @@ The `--load-dir-res` option is deprecated and will be removed in upcoming versio
 
 Uses a custom configuration file instead of the default `neutralino.config.json` file for loading the app
 configuration JSON. This CLI option is helpful for setting a development-only configuration file
-(i.e., `--config-file=neutralino-dev.config.json`).
+(i.e., `--config-file=/neutralino-dev.config.json`).
 
 :::info
 The `neu build` command won't typically
@@ -116,6 +116,10 @@ Overrides the primary native API execution permission.
 ### `--single-page-serve=<true|false>`
 
 Overrides the single page serving option.
+
+### `--try-fallback-modes=<true|false>`
+
+Overrides the fallback mode setting.
 
 ## Window mode
 

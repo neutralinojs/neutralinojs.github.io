@@ -5,6 +5,11 @@ toc_max_heading_level: 2
 
 ## Unreleased
 
+## v6.11.0
+
+### API: filesystem
+- Export the `filesystem.getOpenedFiles()` function.
+
 ## v6.10.0
 
 ### API: computer
