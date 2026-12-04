@@ -77,8 +77,9 @@ await Neutralino.events.dispatch('myTestEvent', {myData: 'Test data'});
 ```
 
 ## events.broadcast(eventName, data)
-Dispatches a new event to all clients (both app and extension clients).
+Dispatches a new event to all app and extension clients connected to the same Neutralinojs process.
 
+Each window created with [`window.create()`](./window.md#windowcreateurl-windowoptions) runs in a separate process, so it only receives broadcasts from clients connected to its own process.
 
 ### Parameters
 
