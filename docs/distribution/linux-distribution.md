@@ -365,8 +365,8 @@ installerassets/
 :::note
 The AppImage implementation downloads the required AppImage tooling and runtime from their official GitHub release sources:
 
-- [`appimagetool`](https://github.com/AppImage/appimagetool/releases/download/continuous)
-- [AppImage Type 2 runtime](https://github.com/AppImage/type2-runtime/releases/download/continuous)
+- [`appimagetool`](https://github.com/AppImage/appimagetool/releases/tag/continuous)
+- [AppImage Type 2 runtime](https://github.com/AppImage/type2-runtime/releases/tag/continuous)
 
 An active internet connection is required the first time an architecture is built. Once downloaded, the required binaries are cached locally in the `.neu-builder-cache` directory and reused for subsequent builds, so they do not need to be downloaded again.
 :::
