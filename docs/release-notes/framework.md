@@ -674,7 +674,7 @@ To solve this issue, we offer an event-based file stream API with the following 
 ## v4.8.0
 
 ### API: os.getEnvs
-`os.getEnv` returns a value for a given environment variable key. Developers had to use alternative methods to retrieve a list of all environment variables with values. The `os.getEnvs` returns all environment variables as a JavaScript object similar to Node's [`process.env`](https://nodejs.dev/en/api/v18/process/#processenv).
+`os.getEnv` returns a value for a given environment variable key. Developers had to use alternative methods to retrieve a list of all environment variables with values. The `os.getEnvs` returns all environment variables as a JavaScript object similar to Node's [`process.env`](https://nodejs.org/docs/latest-v18.x/api/process.html#processenv).
 
 ### API: filesystem
 - Added `pos` and `size` options for `readFile` and `readBinaryFile` methods to set the file cursor position and buffer size respectively.
