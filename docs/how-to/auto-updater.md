@@ -36,6 +36,15 @@ Host the application manifest and resources file on the internet or a private ne
 requirements. You can test auto updater locally by setting up a static server or placing update manifest and
 the resource file into your application's resources directory.
 
+If you publish each release at the same manifest URL, configure your server to send
+`Cache-Control: no-cache` with the manifest. This lets an HTTP cache store the response but
+requires it to check with the server before reusing it. With an `ETag` or `Last-Modified` header,
+the server can confirm that the manifest is unchanged without sending the full file again.
+
+If `Neutralino.updater.checkForUpdates()` still returns an older version, inspect the response
+for the manifest URL in your app's network panel. Check the `version` in the response body and
+the caching headers. If you use a CDN, verify that it also revalidates the manifest.
+
 Also, you can setup a DevOps pipeline to automate your application updates if you need. If you release
 a new application version by upgrading Neutralinojs server, users have to download/install the app
 again since the auto updater only update application resources (including Neutralinojs client).
