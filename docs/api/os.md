@@ -209,7 +209,12 @@ Shows the file save dialog. You can use this function to obtain a path to create
 - `extensions` String[]: Array of file extensions. Eg: `['jpg', 'png']`
 
 ### Return String (awaited):
-Selected filename.
+The selected path, or an empty string if the user cancels.
+
+On Windows, choosing a filter does not guarantee that the dialog appends the file extension.
+For example, if the user enters `report` with a CSV filter selected, the returned path can end
+in `report` instead of `report.csv`. Use `defaultPath` to suggest a filename with the extension.
+If your app requires a specific extension, check the returned path before writing the file.
 
 ```js
 let entry = await Neutralino.os.showSaveDialog('Save to file', {
