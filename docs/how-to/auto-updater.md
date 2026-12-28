@@ -45,9 +45,9 @@ If `Neutralino.updater.checkForUpdates()` still returns an older version, inspec
 for the manifest URL in your app's network panel. Check the `version` in the response body and
 the caching headers. If you use a CDN, verify that it also revalidates the manifest.
 
-Also, you can setup a DevOps pipeline to automate your application updates if you need. If you release
+Also, you can set up a DevOps pipeline to automate your application updates if you need. If you release
 a new application version by upgrading Neutralinojs server, users have to download/install the app
-again since the auto updater only update application resources (including Neutralinojs client).
+again since the auto updater only updates application resources (including Neutralinojs client).
 
 ## Writing code to update your app
 
