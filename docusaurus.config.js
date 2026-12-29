@@ -59,8 +59,8 @@ module.exports = {
           position: 'left',
         },
         {
-          href: 'https://github.com/neutralinojs/gsoc2026',
-          label: 'GSoC 2026',
+          href: 'https://github.com/neutralinojs/gsoc2027',
+          label: 'GSoC 2027',
           position: 'left',
         },
         {
